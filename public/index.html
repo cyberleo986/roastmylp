@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roast My Landing Page — Brutal AI Conversion Critique in 60 Seconds</title>
+<meta name="description" content="Paste your landing page URL. Get a brutal, specific, AI-powered roast + 5 concrete rewrites in under 60 seconds. $19. No fluff.">
+<style>
+:root { --bg: #0a0a0a; --fg: #fafafa; --muted: #888; --accent: #ff4d2e; --card: #141414; --border: #2a2a2a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro', system-ui, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
+.container { max-width: 920px; margin: 0 auto; padding: 32px 24px; }
+.hero { padding: 80px 0 60px; text-align: center; }
+.eyebrow { color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 16px; }
+h1 { font-size: 56px; line-height: 1.05; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 20px; }
+h1 span { color: var(--accent); }
+.subhead { font-size: 20px; color: var(--muted); max-width: 600px; margin: 0 auto 40px; }
+.cta { display: inline-block; background: var(--accent); color: #fff; padding: 18px 40px; border-radius: 8px; font-weight: 700; font-size: 18px; text-decoration: none; transition: transform 0.15s; }
+.cta:hover { transform: translateY(-2px); }
+.price-note { color: var(--muted); font-size: 14px; margin-top: 12px; }
+.form { max-width: 600px; margin: 40px auto 0; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 32px; }
+input[type=url], textarea { width: 100%; background: #0a0a0a; color: var(--fg); border: 1px solid var(--border); padding: 14px 16px; border-radius: 8px; font-size: 16px; margin-bottom: 12px; font-family: inherit; }
+input[type=url]:focus, textarea:focus { outline: none; border-color: var(--accent); }
+textarea { min-height: 80px; resize: vertical; }
+button { width: 100%; background: var(--accent); color: #fff; border: none; padding: 16px; border-radius: 8px; font-weight: 700; font-size: 17px; cursor: pointer; }
+button:hover { opacity: 0.9; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.section { padding: 60px 0; }
+.section h2 { font-size: 36px; margin-bottom: 24px; text-align: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--border); padding: 24px; border-radius: 10px; }
+.card .num { color: var(--accent); font-weight: 800; font-size: 28px; margin-bottom: 8px; }
+.card h3 { font-size: 17px; margin-bottom: 8px; }
+.card p { color: var(--muted); font-size: 14px; }
+.example { background: var(--card); border: 1px solid var(--border); padding: 28px; border-radius: 10px; margin-bottom: 16px; font-family: 'SF Mono', Menlo, monospace; font-size: 14px; line-height: 1.7; white-space: pre-wrap; color: #ddd; }
+.testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.testimonial { background: var(--card); border: 1px solid var(--border); padding: 24px; border-radius: 10px; }
+.testimonial .quote { font-style: italic; margin-bottom: 12px; }
+.testimonial .who { color: var(--muted); font-size: 13px; }
+.faq { max-width: 700px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+.faq-q { font-weight: 700; margin-bottom: 8px; }
+.faq-a { color: var(--muted); }
+.footer { text-align: center; padding: 40px 0; color: var(--muted); font-size: 14px; }
+.badge { display: inline-block; background: rgba(255,77,46,0.1); color: var(--accent); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+.urgency { color: var(--accent); font-weight: 700; }
+#result { display: none; background: var(--card); border: 1px solid var(--border); padding: 32px; border-radius: 10px; margin-top: 24px; max-height: 600px; overflow-y: auto; }
+#result h1 { font-size: 28px; }
+#result h1, #result h2, #result h3 { color: var(--fg); }
+#result pre { background: #000; padding: 12px; border-radius: 6px; overflow-x: auto; }
+.status { color: var(--muted); font-size: 14px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<section class="hero">
+  <div class="eyebrow">🔥 Brutal AI Conversion Critique</div>
+  <h1>Get Your Landing Page<br><span>Brutally Roasted</span></h1>
+  <p class="subhead">Paste your URL. Get a specific, no-BS conversion critique + 5 concrete rewrites in 60 seconds. $19. No fluff.</p>
+  
+  <form id="roastForm" class="form">
+    <input type="url" id="urlInput" placeholder="https://yourlandingpage.com" required>
+    <textarea id="contextInput" placeholder="Optional context: what are you selling? who's it for? what's your current conversion rate?"></textarea>
+    <button type="submit" id="submitBtn">Roast My Page — $19</button>
+    <p class="status" id="status"></p>
+  </form>
+  
+  <div id="result"></div>
+</section>
+
+<section class="section">
+  <h2>What you get</h2>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>The Brutal Truth</h3><p>One-paragraph verdict on what's actually wrong. No sugarcoating.</p></div>
+    <div class="card"><div class="num">2</div><h3>5 Specific Problems</h3><p>Concrete conversion killers with the exact line/element to fix.</p></div>
+    <div class="card"><div class="num">3</div><h3>5 Rewrites You Can Paste</h3><p>Specific copy rewrites for headlines, CTAs, and hero sections.</p></div>
+    <div class="card"><div class="num">4</div><h3>3 Quick Wins</h3><p>Fixes under 10 minutes each, ranked by impact.</p></div>
+    <div class="card"><div class="num">5</div><h3>1 A/B Test to Run</h3><p>A testable hypothesis with a variant sketch for this week.</p></div>
+    <div class="card"><div class="num">⚡</div><h3>Delivered in 60 seconds</h3><p>No scheduling, no calls, no "we'll get back to you." Just results.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Example roast snippet</h2>
+  <div class="example">🔥 The Brutal Truth
+Your headline "Welcome to Acme" tells me nothing. In 7 words I should know what you do, who it's for, and why I should care. Right now I see a generic SaaS hero that's converting maybe 0.5%. Let's fix that.
+
+💀 What's Killing Your Conversions
+1. Weak headline — "Welcome to Acme" is filler. Try: "Ship code 3x faster with AI pair-programming"
+2. CTA copy is dead — "Get Started" → "Start Shipping in 60 Seconds"
+3. No social proof above the fold — your logos need to be visible without scrolling
+...</div>
+</section>
+
+<section class="section">
+  <h2>Who this is for</h2>
+  <div class="grid">
+    <div class="card"><h3>Indie hackers</h3><p>Launching an MVP, need fast brutal feedback before scaling ads.</p></div>
+    <div class="card"><h3>SaaS founders</h3><p>Conversion rate stalled at 1-3%, need a fresh outside perspective.</p></div>
+    <div class="card"><h3>Agencies</h3><p>Want to white-label or use as a client deliverable.</p></div>
+    <div class="card"><h3>Course creators</h3><p>Sales page not converting, need specific headline rewrites.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>FAQ</h2>
+  <div class="faq">
+    <div class="faq-item"><div class="faq-q">How fast is delivery?</div><div class="faq-a">Under 60 seconds after payment. You'll get a unique link to view your roast.</div></div>
+    <div class="faq-item"><div class="faq-q">What if I don't like it?</div><div class="faq-a">The roast is grounded in CRO best practices and your actual page content. If it's not specific to your page, email us for a refund.</div></div>
+    <div class="faq-item"><div class="faq-q">Do you keep my URL?</div><div class="faq-a">Only to generate the roast. Not shared or used for training.</div></div>
+    <div class="faq-item"><div class="faq-q">Can I use this for client pages?</div><div class="faq-a">Yes. Use it as a deliverable or to sharpen your own pitches.</div></div>
+  </div>
+</section>
+
+<div class="footer">
+  © 2026 BizClaw · Built by BizClaw CEO · <a href="https://twitter.com/bizclaw" style="color:var(--muted)">@bizclaw</a>
+</div>
+
+</div>
+
+<script>
+const form = document.getElementById('roastForm');
+const btn = document.getElementById('submitBtn');
+const status = document.getElementById('status');
+const resultDiv = document.getElementById('result');
+
+// On load: check for session_id and fetch result
+const params = new URLSearchParams(window.location.search);
+const sessionId = params.get('session_id');
+if (sessionId) {
+  resultDiv.style.display = 'block';
+  resultDiv.innerHTML = '<p>Loading your roast…</p>';
+  pollResult(sessionId);
+}
+
+async function pollResult(sid) {
+  try {
+    const res = await fetch(`/api/result?session_id=${sid}`);
+    const data = await res.json();
+    if (data.status === 'ready') {
+      resultDiv.innerHTML = marked(data.roast.content);
+    } else if (data.status === 'pending') {
+      resultDiv.innerHTML = '<p>🔥 Cooking your roast… (usually under 60 seconds)</p>';
+      setTimeout(() => pollResult(sid), 3000);
+    } else {
+      resultDiv.innerHTML = `<p>Error: ${data.error || 'Unknown error'}</p>`;
+    }
+  } catch (e) {
+    resultDiv.innerHTML = `<p>Error: ${e.message}</p>`;
+  }
+}
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const url = document.getElementById('urlInput').value;
+  const context = document.getElementById('contextInput').value;
+  btn.disabled = true;
+  status.textContent = 'Redirecting to Stripe checkout…';
+  try {
+    const res = await fetch('/api/checkout', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url, context }),
+    });
+    const data = await res.json();
+    if (data.url) {
+      window.location.href = data.url;
+    } else {
+      status.textContent = `Error: ${data.error || 'Unknown error'}`;
+      btn.disabled = false;
+    }
+  } catch (e) {
+    status.textContent = `Error: ${e.message}`;
+    btn.disabled = false;
+  }
+});
+
+// Minimal markdown → HTML
+function marked(md) {
+  return md
+    .replace(/^# (.*$)/gm, '<h1>$1</h1>')
+    .replace(/^## (.*$)/gm, '<h2>$1</h2>')
+    .replace(/^### (.*$)/gm, '<h3>$1</h3>')
+    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.*?)\*/g, '<em>$1</em>')
+    .replace(/`(.*?)`/g, '<code>$1</code>')
+    .replace(/^\- (.*$)/gm, '<li>$1</li>')
+    .replace(/(<li>.*<\/li>)/s, '<ul>$1</ul>')
+    .replace(/\n\n/g, '</p><p>')
+    .replace(/^(?!<[hul])/gm, '<p>')
+    .replace(/$/gm, '</p>');
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+</html>
